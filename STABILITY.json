@@ -1,0 +1,11 @@
+{
+  "test_n_with_all_repeats": 149,
+  "agreement_rep1_rep2": 1.0,
+  "agreement_rep1_rep3": 1.0,
+  "agreement_rep2_rep3": 1.0,
+  "methods_with_any_flip": 0,
+  "f1_rep1": 0.3158,
+  "f1_rep2": 0.3158,
+  "f1_rep3": 0.3158,
+  "methods_missing_repeats": 0
+}

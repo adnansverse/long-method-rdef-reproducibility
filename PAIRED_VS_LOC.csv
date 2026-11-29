@@ -1,0 +1,4 @@
+config,config_correct_LOC_wrong,LOC_correct_config_wrong,mcnemar_exact_p
+A,5,20,0.004077315330505371
+B,5,21,0.002493917942047119
+C,5,15,0.04138946533203125

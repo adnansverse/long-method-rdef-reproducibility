@@ -1,0 +1,16 @@
+{
+  "chosen_policy": "loc_only",
+  "test_changes": 0,
+  "TP": 26,
+  "FP": 5,
+  "TN": 112,
+  "FN": 6,
+  "precision": 0.8387,
+  "recall": 0.8125,
+  "f1": 0.8254,
+  "specificity": 0.9573,
+  "balanced_accuracy": 0.8849,
+  "mcc": 0.7788,
+  "precision_at_11.4pct_prevalence": 0.7098,
+  "f1_at_11.4pct_prevalence": 0.7577
+}

@@ -1,0 +1,8 @@
+{
+  "config": "A",
+  "budget_ratio": 0.3,
+  "rank_rule": "|nonblank_loc - 25| then sample_id",
+  "selection": "validation F1 desc, then fewer changes, then loc_only>veto>rescue>replace",
+  "chosen_policy": "loc_only",
+  "chosen_using": "phase7_validation_only"
+}
