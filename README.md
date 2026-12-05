@@ -1,5 +1,5 @@
 # Reproducibility Package — Repository-Disjoint Evaluation of a LOC Heuristic and Gemini for Java Long Method Detection
-Status: COMPLETE — final audited Phase 7 outputs included (29 Nov 2026). Public GitHub/Zenodo release prepared here; DOI to be minted at deposit (Issue 8 fix).
+Status: COMPLETE — final audited Phase 7 outputs included (29 Nov 2026). Public release deposited on Zenodo — DOI: [10.5281/zenodo.24652184](https://doi.org/10.5281/zenodo.24652184) (Issue 8 fix).
 
 Contents
 - PHASE7_PROTOCOL_FROZEN.md — preregistered Phase 7 protocol incl. Amendments V1.1/V1.2 (all dated, pre-analysis).
